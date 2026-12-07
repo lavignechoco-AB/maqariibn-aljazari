@@ -1,0 +1,92 @@
+{
+  "name": "AdTemplate",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "\u0627\u0633\u0645 \u0627\u0644\u0642\u0627\u0644\u0628"
+    },
+    "category": {
+      "type": "string",
+      "description": "\u0646\u0648\u0639 \u0627\u0644\u0625\u0639\u0644\u0627\u0646\u0627\u062a",
+      "enum": [
+        "hifz",
+        "mutoon",
+        "qiraat",
+        "programs",
+        "admission",
+        "results"
+      ],
+      "enumColors": [
+        "green",
+        "blue",
+        "purple",
+        "yellow",
+        "pink",
+        "gray"
+      ]
+    },
+    "design_url": {
+      "type": "string",
+      "description": "\u0631\u0627\u0628\u0637 \u0627\u0644\u0642\u0627\u0644\u0628 \u0641\u064a Canva"
+    },
+    "thumbnail_url": {
+      "type": "string",
+      "description": "\u0635\u0648\u0631\u0629 \u0645\u0639\u0627\u064a\u0646\u0629 \u0627\u0644\u0642\u0627\u0644\u0628"
+    },
+    "brand_template_id": {
+      "type": "string",
+      "description": "\u0645\u0639\u0631\u0651\u0641 Brand Template \u0641\u064a Canva"
+    },
+    "fields": {
+      "type": "array",
+      "description": "\u062d\u0642\u0648\u0644 \u0627\u0644\u0642\u0627\u0644\u0628 \u0648\u0631\u0628\u0637\u0647\u0627 \u0628\u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062f\u0648\u0631\u0629",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "active": {
+      "type": "boolean",
+      "description": "\u0645\u0641\u0639\u0651\u0644",
+      "default": true
+    },
+    "order": {
+      "type": "number",
+      "description": "\u0627\u0644\u062a\u0631\u062a\u064a\u0628"
+    }
+  },
+  "required": [
+    "name",
+    "category"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
